@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,customer_name,segment,product_id,product_name,category,subcategory,quantity,unit_price,discount,sales_channel,country,city,state,region,profit
+O-1001,2025-01-05,C-001,Alpha Corp,Corporate,P-001,Laptop Pro 15,Technology,Laptops,5,1200,0.05,Online,USA,New York,NY,East,2500
+O-1002,2025-01-06,C-002,Beta LLC,Small Business,P-002,Office Chair,Office Supplies,Furniture,10,150,0,Offline,USA,Chicago,IL,Central,400
+O-1003,2025-02-10,C-003,Gamma Inc,Corporate,P-003,4K Monitor,Technology,Monitors,8,300,0.1,Online,Canada,Toronto,ON,North,900
+O-1004,2025-03-15,C-004,Delta Co,Consumer,P-004,Wireless Mouse,Technology,Accessories,20,40,0.05,Online,USA,San Francisco,CA,West,200
+O-1005,2025-03-20,C-001,Alpha Corp,Corporate,P-002,Office Chair,Office Supplies,Furniture,3,150,0.15,Offline,USA,Boston,MA,East,100
